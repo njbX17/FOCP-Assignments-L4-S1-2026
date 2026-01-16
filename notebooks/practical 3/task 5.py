@@ -1,0 +1,5 @@
+# THE TERNARY OPERATOR
+
+# task: rewrite as ternary expression
+age = 20
+print("you are an adult" if age >= 18 else "you are not an adult, yet!")

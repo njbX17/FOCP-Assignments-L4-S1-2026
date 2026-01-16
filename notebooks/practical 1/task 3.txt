@@ -1,0 +1,6 @@
+using arrow keys to scroll through commands
+
+up arrow key: scroll through previous commands
+down arrow key: scroll forward
+
+to execute any previous command scroll the desired command and press enter to execute.
